@@ -1,2 +1,2 @@
 # MiPrimerRepositorio
-Es un repositorio de ejemplo para la materia de Diseño de paginas web.
+ESTE ES MI PRIMER CAMBIO GESTIONADO CON GIT DESDE EL ITPM
